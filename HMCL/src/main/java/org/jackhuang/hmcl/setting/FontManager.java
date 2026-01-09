@@ -45,7 +45,7 @@ import static org.jackhuang.hmcl.util.logging.Logger.LOG;
 public final class FontManager {
 
     public static final String[] FONT_EXTENSIONS = {
-            "ttf", "otf", "woff"
+            "ttf", "otf", "woff", "woff2"
     };
 
     public static final double DEFAULT_FONT_SIZE = 12.0f;
